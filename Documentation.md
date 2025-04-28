@@ -776,6 +776,494 @@ And I will see you in the next one.
 
 
 ```
+favorite_food = "Sushi"
+
+puts favorite_food
+```
+
+## 36. Parallel Variable Assignment
+In this lesson, we'll learn how we can assign multiple values to multiple variables on the same line.
+
+So it's a little bit of a shortcut and it is called parallel variable assignment.
+
+So let's say I have three variables A, B and C, and I want to assign them to the values ten, 20 and
+
+30 respectively.
+
+So knowing what we currently know, we can write code like this here is variable A being assigned to
+
+the value ten.
+
+Here is the variable B being assigned to the value 20 and then the variable C being assigned to value
+
+30.
+
+And we can output these values to confirm that these variables have been properly assigned, we can
+
+do the puts method and as a reminder, we can actually use commas to separate multiple entries that
+
+we would like for puts to output for us.
+
+So we could simply write this as puts a comma, B, comma c, and I am adding a space after the comma
+
+that is not technically required, but it makes this easier to read.
+
+And all this tells Ruby is output the values of these three variables and put a line break after each
+
+one.
+
+So we're going to see ten, 20, 30 on the right hand side.
+
+So here is what the shortcut looks like.
+
+What I'm going to do is still use an equals sign because that is the assignment operator.
+
+That is what actually designates a value for a name like a variable.
+
+But this time around, on the left hand side of the equal sign, I'm going to declare all of my variables
+
+and separate each one with a comma.
+
+I'm going to do that all on the same line.
+
+So if I want three variables A, B and C, I'm simply going to write them out, just like I did here,
+
+separated by a comma.
+
+And then I'm also going to add a space just to make it more readable.
+
+So a then a comma and a space B, then a comma and a space C and this allows me to define three variables
+
+A, B and C, So on the right hand side of the equals sign, I'm going to assign the same number of
+
+values.
+
+And for the values, I'm similarly going to separate them with a comma.
+
+So if I have three variables on the left, then I need three values on the right hand side of the equal
+
+sign, separated by commas.
+
+So this time around I'm going to do ten comma space, 20 comma, space 30.
+
+So as many values as you have right here on the left is how many values you should have right here on
+
+the right.
+
+So three variables being assigned to three values.
+
+And the way it's going to work is sequentially.
+
+So because A is first in line, it's going to be assigned to ten, which is the first value on the right
+
+hand side, B is second in line on the left, so it will be assigned to the second value in line on
+
+the right, which is 20 and C the third value in line on the left or the third variable in line, to
+
+be more precise, will be assigned to the third value on the right, which is 30.
+
+So now if I output A, B and C, once again you're going to see we get the exact same result.
+
+So this is just a little bit of a shortcut in two lines.
+
+We can accomplish what we did in four and just makes the code a little bit cleaner.
+
+Typically you'll see the syntax when these variables are directly connected to each other in the sense
+
+that they share something in common or are related to the same construct.
+
+If they're three totally random variables that have nothing to do with each other, it's probably a
+
+good idea to write them out like this because it kind of better communicates that they're separate and
+
+independent.
+
+Whenever you bundle things up like this, it's usually to communicate that these things are directly
+
+related to each other.
+
+All right.
+
+That's all there is to cover in this lesson.
+
+So I will see you in the next one.
 
 ```
+a = 10
+b = 20
+c = 30
+puts a, b, c
+
+a, b, c = 10, 20, 30
+puts a, b, c
+```
+## 37. Swapping Variable Values
+In this lesson, I want to show you how we can swap the values of two variables.
+
+In other words, if we have two variables, how can we take their respective values and flip them around,
+
+Reverse them so that one variable is holding the other variable's value and vice versa?
+
+So let me show you what I mean.
+
+What I'm going to do is declare two variables A and B, and I'll just assign them to arbitrary values.
+
+So here's a assign to one and here's B assigned to and I'm just going to output the value of A and B,
+
+and you can see we get one and two.
+
+So what I want to do here is to swap these variables and the respective values.
+
+So I want a to be equal to two and B to be equal to one.
+
+And I can do this all in one line in Ruby.
+
+So we're going to utilize the syntax that we wrote in the previous lesson where we assigned multiple
+
+variables to multiple values on the same line.
+
+As a reminder, we simply separate both the variables and the values with commas.
+
+So we're going to stick with A and B here.
+
+So we're going to say A comma space B, so that's going to create or reassign two variables.
+
+And now what I want to do is provide their respective values in order on the right hand side.
+
+And remember, the right hand side is going to be evaluated first.
+
+So if I want a to be equal to two, I need to provide a value here that currently represents two at
+
+this point in the program's execution.
+
+And that variable or that value is going to be B, then I'm going to put a comma and then the value
+
+A, So you'll notice these sides are the inverse of each other.
+
+And the reason this is going to work is once again because Ruby evaluates the right side of an expression
+
+first, the right side of an equal sign.
+
+So if we completely ignore this section and just think about what B comma A means, it means take the
+
+value of B and then follow it up with the value of A, So the current value of B when this line runs
+
+is two, and then the value of a is equal to one.
+
+So that is what the right hand side evaluates to.
+
+It's the values two and one in order.
+
+And we're going to assign the variables A and B to these two numbers in sequence.
+
+So A becomes two and B becomes one.
+
+So after we perform that line, we are going to swap the values of the original variables A and B began
+
+as one and two, and after this line, A and B are going to reverse or flip or swap to be two one.
+
+So A is equal to two and B is equal to one.
+
+And this can be a helpful technique.
+
+Sometimes when you have variables and you want to flip their values without needing to create a third
+
+variable to hold an original value, you can basically kind of take their values and invert them or
+
+swap them in a single line.
+
+It's one example of syntax that Ruby offers us that allows us to accomplish something like this in a
+
+very elegant manner.
+
+All right.
+
+So once again, we write our variable names on the left hand side and then an equal sign.
+
+And then we want to write their assignments or their values on the right hand side, and that's going
+
+to be evaluated first.
+
+So if we want to reassign A and B to their inverse, we simply write B and A, that's going to evaluate
+
+to their original values and that's what we're going to assign A and B to on this line.
+
+It's still the exact same variable principles that we've talked about in this section.
+
+We're still coming up with a name, in this case A and B, though we are assigning to a value, we're
+
+just being more creative with our use of where are these values that we are assigning coming from.
+
+All right.
+
+That's all there is to cover in this lesson.
+
+So I will see you in the next one.
+```
+a = 1
+b = 2
+puts a, b
+
+a, b = b, a # 2, 1
+puts a, b
+```
+
+##  38. Assignment Shortcuts
+In this lesson, I want to introduce some helpful shortcuts that are available in Ruby whenever we are
+
+assigning a value to a variable.
+
+More specifically, this applies to situations where we have a variable and we want to do something
+
+to its value.
+
+And once we do that something and we get back a result, we want to take that result and assign it back
+
+to the original variable name.
+
+So let me show you an example.
+
+Let's say I have a variable like a and I'm going to assign it to the value ten.
+
+And what I want to do is I want to add five to this value.
+
+And afterwards I want to take the result and assign it back to my A variable.
+
+So we introduced one way to accomplish this a couple lessons ago.
+
+We could simply write a equals A plus five.
+
+And again, the reason this syntax is going to work is because Ruby always evaluates the right hand
+
+side of an equal sign first.
+
+So it's going to say, what is a plus five equal to it's ten plus five.
+
+That is equal to 15.
+
+And after Ruby completes that evaluation, it's going to assign a to 15.
+
+And a after line number two is going to be equal to 15.
+
+So what did we do here?
+
+We performed an operation on a variable's value.
+
+We took the result and we assigned it back to the variable.
+
+A So because this is such a common operation in Ruby, there are shortcuts available for things like
+
+this.
+
+So let me show you how we can accomplish the exact same result as we have on line number two, but with
+
+even less code.
+
+It looks like this.
+
+So I'm going to comment out this line.
+
+And then on the next line I'm going to write the syntax.
+
+We're going to start with the variable, which is a and then rather than simply writing equals by itself,
+
+I'm going to use this special syntax, this special shortcut, which is plus equals, then a space and
+
+a value like five.
+
+So what this means on line number three is the exact same thing as line number two.
+
+It means take the variable, a, add five to it or add whatever value is on the right hand side to the
+
+original value.
+
+Then when you get the result, assign it back to the variable.
+
+A So when I rerun this file, you'll see the result is the exact same and that is to be expected because
+
+line number three is a shortcut for line number two.
+
+The way I like to reason about it is I like to look at these symbols and think about them in order from
+
+left to right.
+
+And that describes the order of operations.
+
+So first up is the plus.
+
+So I think to myself, first ADD and then the equal sign is the assignment.
+
+So then assign.
+
+So first ADD and with the result, assign that back to a and then what we add in this case, five is
+
+what goes on the right hand side of the plus equals symbol, right?
+
+So similarly, if I did plus equals seven, that would mean add seven and assign back to a so a starts
+
+out as ten, then we add seven to get 17, then we reassign back to a so a when I output it with the
+
+puts method is going to be equal to 17.
+
+So that plus equals is an example of a shorthand, which just basically means a shortcut, a syntax
+
+that allows us to accomplish the exact same result but with less code.
+
+And this will actually apply to a lot of different mathematical operations in Ruby.
+
+So for example, we can do the same thing with subtraction.
+
+So let's say I have a variable here called B and I'll assign it to 100.
+
+And let's say I want to subtract, let's say 40 from B and assign the result back to be the first way
+
+to do this is to say B equals B -40.
+
+So once again, Ruby will evaluate this first 100 -40 will give us 60, and then Ruby will reassign
+
+B to the final evaluation of 60, and B will be equal to the value of 60.
+
+There it is on the right hand side.
+
+Another way to accomplish this operation is to say B, and then this time around, the symbol is going
+
+to be minus equals.
+
+And it works the exact same way.
+
+It tells Ruby first, subtract the value on the right hand side from B's current value, and then once
+
+you get that result, assign it back to B, So this means take 100, subtract 40, you're going to get
+
+60, then reassign back to B, and that way we're going to get the exact same result 60 on the right
+
+hand side.
+
+So lines seven and eight are equivalent.
+
+They accomplish the same technical result.
+
+But because this kind of logic is very common, Ruby also has this helpful shortcut to help us accomplish
+
+the exact same thing.
+
+One more example with multiplication.
+
+Let's say I have a variable called C equal to three, and let's say I want to multiply the value by
+
+four and assign it back to C the first.
+
+Option looks like this.
+
+C equals C times four.
+
+Ruby will evaluate this side first, so it's going to plug in three where C is, It's going to say three
+
+times four gives us 12 reassign C to be 12.
+
+So then C when output is going to be equal to the value 12 But we can simplify this syntax with a shorthand
+
+that looks like C followed by a asterisk equals sign, and then the value we want to multiply by.
+
+So once again, follow the logic from left to right.
+
+First, the asterisk, which is the multiplication operator tells Ruby Multiply the current value of
+
+C by the value on the right hand side, which is four.
+
+Then once you get that product, once you get that final result, reassign it back to the C variable.
+
+So this means take three, multiply by four to get 12 and reassign 12 back to C.
+
+So when I execute the file, we're going to get the exact same result.
+
+All right.
+
+As it turns out, a lot of these symbols will actually work even in non-mathematical situations.
+
+So we know that the plus symbol does addition when it comes to numbers, but it also does concatenation
+
+when it comes to strings.
+
+And as we'll find out, something like this can also work with strings.
+
+So, for example, let's say I have a variable like name and name equals, let's say Boris.
+
+If I want to say something like name plus equals the great, and I'm just going to add a space at the
+
+very beginning, what this means is take the current value of the name variable, which is the string.
+
+Boris concatenate with the plus sign the concatenation operator in this case concatenate or append this
+
+string to the end of Boris.
+
+And once you get that brand new string of Boris, the great reassign, the name variable to that new
+
+string of Boris to great.
+
+So this now is going to equal Boris to great.
+
+And that's why I made sure to add a space right here at the beginning of the string just to make sure
+
+we have a space after the end of Boris.
+
+But you'll notice the symbols here work the exact same way as they do with addition.
+
+It's just that we're working with strings.
+
+So Ruby knows that we need to concatenate because we're dealing with text rather than add, because
+
+here we're dealing with numbers.
+
+But the same principle applies whenever you have this kind of operation where you have a value being
+
+represented by a variable and you want to perform some logic on that value, maybe you want to add or
+
+subtract or concatenate and then you want to take the result of that operation and reassign it back
+
+to the original variable.
+
+It's for those kinds of operations that these shortcuts exist and they just offer you a little bit less
+
+syntax, a little bit less code to write to accomplish the exact same result.
+
+All right.
+
+That's all there is to cover in this lesson.
+
+So I will see you in the next one.
+```
+a = 10
+# a = a + 5
+a += 7
+puts a
+
+b = 100
+# b = b - 40
+b -= 40
+puts b
+
+c = 3
+# c = c * 4
+c *= 4
+puts c
+
+name = "Boris"
+name += " The Great"
+puts name
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
