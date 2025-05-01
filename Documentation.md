@@ -1987,6 +1987,350 @@ That's all there is to cover here and I will see you in the next lesson.
 
 # puts 5.length
 ```
+## 45. Method Chaining
+In this lesson, we'll learn about method chaining.
+
+What it means to chain methods is to apply a sequence of methods in order, usually on the same line.
+
+We're creating a chain or a sequence of methods right after each other.
+
+And the reason we're going to be able to do this is because we're always working with objects in Ruby,
+
+and objects are going to have methods, including the objects that are the return values of other methods.
+
+So let me show you what I mean.
+
+Let's begin by declaring a string.
+
+It's just going to be an arbitrary string of Hi there, and I'm going to invoke the Upcase method on
+
+that string and output that result.
+
+And that of course is going to be a string with the characters.
+
+Hi there.
+
+In all uppercase.
+
+Now here's an important thing to consider What the Upcase method returns to us as a return value is
+
+a brand new string object, right?
+
+It's the exact same type of object as we began with right here because we are getting a string object
+
+back and because every string object in Ruby has methods, we can continue to invoke methods on this
+
+resulting string object right here.
+
+So let's say I wanted to take this string, this uppercase string and find out its length in order to
+
+find out the length of a string, I simply invoke the dot length method.
+
+Right?
+
+just.to invoke a method and then the method name.
+
+And we have a valid string right here.
+
+It is being dynamically generated from the Upcase method, but it is still a string nonetheless, and
+
+thus it is going to have a length method.
+
+So right here I can simply do dot length.
+
+And when I output this, we're going to get eight.
+
+All right.
+
+So what is going on here?
+
+So here's the entire process in sequence.
+
+We begin with a string of hi there.
+
+In all lowercase, we invoke the uppercase method on that string to get a brand new string of Hi there
+
+in uppercase.
+
+That new string is a string object, so it's going to have the exact same string methods like uppercase,
+
+like downcase and like length.
+
+And then on that uppercase string, we invoke the length method on that string object and that tells
+
+us the final value of eight.
+
+And what is eight here?
+
+Eight is also an object in Ruby.
+
+It is a integer object and we can actually continue to sequence on a whole bunch of methods in here.
+
+So for example, we know in Ruby that we have the successor method on an integer which returns the next
+
+number in line.
+
+So knowing that this evaluates to an integer and knowing that an integer object has a successor method,
+
+we can do dot oops right here.
+
+Dot successor dot Sukaesih.
+
+So we're going from string to string to integer, and then the successor method returns a new integer
+
+object equal to nine, and that integer object is going to have its own methods as well, right?
+
+So the entire process here in a single line here is just taking respective objects and knowing the methods
+
+that they have available and just simply invoking them on the successive object that we get.
+
+And that is why it is called method chaining, because we are chaining on creating a chain, creating
+
+a sequence of methods in order, and they can consist of different objects in between.
+
+Right?
+
+There's another very, very simple and silly example.
+
+If I start with something like a integer, like ten, we know that that object of an integer has a next
+
+method that's going to give us the value.
+
+11 But not just the value 11 in human terms, but in Ruby terms, it's going to give us a new integer
+
+object equal to 11.
+
+And that integer object is also going to have a next method.
+
+So if I sequence on next on that resulting return value, this value of 11, we're going to get 12,
+
+right?
+
+And then if I take this integer that I get from this entire operation, that integer is also going to
+
+have predecessor and next and successor methods.
+
+So for example, right here I can do pred for predecessor, which means start with ten call next to
+
+get a new integer object equal to 11 call next on that integer to get a new integer object equal to
+
+12 and then call predecessor on that 12 integer object to get a new integer object which when printed,
+
+will equal 11.
+
+And that's just kind of a fun exercise to remind us in Ruby that we're always dealing with objects in
+
+one way or another.
+
+We can begin by declaring our own objects in line like we did with the value Hi there, or ten.
+
+But even when we invoke a method using our dot syntax, we are ultimately getting not just a return
+
+value but another Ruby object.
+
+And that Ruby object is going to have the same functionalities and behaviors available on them right
+
+there, all of the same type.
+
+Every string is going to have this combination of methods.
+
+Every integer is going to have this family of methods.
+
+And so we're getting back brand new objects, but they all have the same interface, they all have the
+
+same functionality to perform these operations and behaviors through methods.
+
+And with method chaining, we're just creating a chain of these of these methods in sequence to arrive
+
+at some kind of result.
+
+Always an object at the end of the day.
+
+All right.
+
+That's all there is to cover in this lesson.
+
+So I will see you in the next one.
+
+
+```
+puts "hi there".upcase.length.succ
+
+puts 10.next.next.pred
+```
+## 46. The inspect Method
+
+In this lesson, I want to introduce a method that is available on every Ruby object, and it is the
+
+inspect method.
+
+The inspect method converts an object to a string representation that is fit for debugging.
+
+So you may recall earlier in the course that we introduced the P method, it was just one letter, it
+
+looked like this.
+
+And what the P method offered us is a more technical output that is beneficial for a developer to be
+
+able to see more details about an object.
+
+So, for example, I showed you that we can do something like Hello World here and use my slash an escape
+
+character to print out a string that included the double quotes as well as the presence of that slash
+
+n character for a new line.
+
+In comparison, if I did this exact same string, but I used the puts method that would be a much more
+
+human readable representation where there were no quotes around the string.
+
+So what I want to show you is that what the P method does is it actually calls the inspect method on
+
+whatever value we provide to actually output.
+
+So what we have right now on line number four is equivalent to taking line number one and calling the
+
+inspect method on that string or any other Ruby object for that matter.
+
+So when we invoke the inspect method, it takes the object that we have invoked the method on and it
+
+converts that object to a string representation that is helpful for debugging.
+
+So a more technical representation that tries to communicate more technical details about that given
+
+object.
+
+Right now we're only seeing this example with the context of strings just because we don't know that
+
+many ruby objects.
+
+But you'll come to discover as we progress throughout the course, that inspect will always give you
+
+kind of a better look at that object and more of its details.
+
+And on a string, it's no different.
+
+The point here, though, is that the inspect method right here is the exact same thing as what happens
+
+when we invoke the P method in Ruby.
+
+So what P actually does behind the scenes is it takes the object we give it and secretly calls, inspect
+
+on it and then outputs that result to the screen.
+
+So it is actually the inspect method behind the scenes that converts the given object into its technical
+
+representation.
+
+And this is just one example of how Ruby's own methods like P interact with specific object methods
+
+like inspect behind the scenes.
+
+This is basically just an operation for this behind the scenes.
+
+This is kind of the nice way of writing this code out fully.
+
+Whenever we use P, it's basically a shortcut to tell Ruby, Take the object, call the inspect method
+
+on it and show me that output in the output of the program.
+
+All right.
+
+That may be a little bit too technical and may not be super beneficial right now, but hopefully it
+
+starts to shed light on the fact that a lot of these operations and methods and objects in Ruby are
+
+all interrelated.
+
+They all connect to each other and a lot of these operations just represent method calls on objects.
+
+At the end of the day, that's all that methods are.
+
+They're just behaviors available on these data structures that we are interacting with throughout our
+
+program.
+
+That's all there is to cover in this lesson.
+
+So I will see you in the next one.
+
+````
+
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
