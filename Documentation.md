@@ -1791,31 +1791,202 @@ puts expression.downcase
 
 ```
 
-##
+## 42-Integer_Methods.rb
+In this lesson, I want to show you some methods that are available on integer objects in Ruby just
 
+to showcase that the way that we invoke a method is going to be consistent regardless of the type of
 
+object that we are working with.
 
+So for example, here is the integer ten, and that is not a string.
 
+That is a totally different type of object.
 
+It is an integer, but methods work the exact same way as they do on strings, because everything in
 
+Ruby is an object and objects are going to have different methods.
 
+So, for example, if I want to invoke a method on this integer, it's as simple as putting a dot and
 
+then putting a valid method name.
 
+So for example, there is a method called next and that is going to give us a number one higher than
 
+the number that the method is invoked upon.
 
+So the next value after ten and that is going to give us 11.
 
+So the return value of the next method is a new integer object storing the value.
 
+11.
 
+Here's another example.
 
+If I take negative one and call next on that, we're going to get the value zero.
 
+Same exact principle.
 
+We're starting with an object.
 
+We're using the dot syntax to invoke a method that basically means running a procedure or asking the
 
+object to do something for us.
 
+And that operation will typically produce a return value like the ones we see on the right hand side.
 
+And that's going to be another object of its own.
 
+That's why everything is object oriented, because we're starting with an object, a data structure,
 
+we're interacting with it, and we're producing a new object, a new data structure.
 
+So that is next.
+
+And there's actually going to be a method that does the exact same thing, and that is called successor,
+
+which is abbreviated as CC.
+
+That is short for successor.
+
+It's just an alias, which means an alternate name for the same method.
+
+So this will do the exact same thing.
+
+It's going to give us the next value in sequence.
+
+Now if you want to get the number one before there is a similar method called predecessor, Pred is
+
+its shortened name and that will give you a number one lower.
+
+So here we can see nine.
+
+Right here is the predecessor of ten.
+
+And if I take, for example, negative one and call the predecessor method on that, we're going to
+
+get negative two.
+
+So this is basically the exact same thing as either adding plus one or subtracting minus one.
+
+And those are both valid ways that we can arrive at the same result.
+
+But this is thinking about that exact same problem from a method oriented approach, just to get us
+
+thinking about what exactly a method is.
+
+It's just the command.
+
+It's an instruction to a given object to do something or to produce something.
+
+And methods work the exact same way on integers as they do on strings and as they do on every other
+
+type of object that we're going to be exploring throughout the course.
+
+So hopefully that gives you a better sense of exactly what an object method is.
+
+And I will see you in the next lesson.
+
+```
+puts 10.next
+puts -1.next
+puts 10.succ
+
+puts 10.pred
+puts -1.pred
+
+```
+### Coding Exercise Solution: Intro to Object Methods
+
+```
+actor = "Stallone"
+ 
+# Use a method to determine the number of characters in 
+# the string above. Output the value to the screen.
+puts actor.length
+ 
+# Using the string above, invoke a method to create a new string 
+# with all characters in UPPERCASE. Output the value to the screen.
+puts actor.upcase
+
+```
+
+## 44. Exceptions: NoMethodError
+
+In this lesson, we'll introduce another exception in Ruby, another error that can occur in our program.
+
+And it is the no method error.
+
+The no method error exception occurs when we reference a method that does not exist on an object.
+
+So the first way that we can trigger this error is simply by making a typo.
+
+So for example, if I have a string right here like Hello and I call the length method on it, that
+
+method of course exists.
+
+So we're going to get the return value of five.
+
+However, if I accidentally misspell the method like so that is not a valid method on a string object.
+
+So we're going to get an error when we run the file and it's going to tell us undefined method length
+
+for hello, which is our specific string.
+
+And then here it's going to tell us what the actual object type is, which is string.
+
+So you're going to see once again the place in your code where the error occurs.
+
+And then this helpful message from Ruby, Hey, did you mean this method, which is length?
+
+And that is correct.
+
+And that is how you can identify mistakes in your code.
+
+The second way that you can make this mistake is if you simply reference a method that does not exist
+
+at all.
+
+So, for example, the idea of a length exists on a string.
+
+It is the number of characters on that string object.
+
+In comparison, an integer like five really doesn't have any concept of length.
+
+It's just a number.
+
+It's a value.
+
+So if I make a mistake and think that there is a length method on an integer object, there is none.
+
+So I'm going to get the exact same exception where Ruby will say you have an undefined method length
+
+on a value of five, which is an integer object, which is a no method error exception.
+
+The name kind of describes the situation.
+
+It is an error because there is no such method.
+
+No method of that name exists.
+
+In this case, Ruby cannot even offer you a suggestion because it is not a typo.
+
+It is just the fact that a method called length does not exist on a ruby integer object.
+
+It only exists on a string object.
+
+And that's really all there is to cover in this lesson.
+
+As always, I want to make sure you see these errors so that you become comfortable with identifying
+
+them and also not worrying whenever you run into them in your code.
+
+That's all there is to cover here and I will see you in the next lesson.
+
+```
+# puts "hello".lenth
+
+# puts 5.length
+```
 
 
 
