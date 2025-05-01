@@ -1437,6 +1437,381 @@ puts TAX_RATE
 # TAX_RATE = 0.13
 # puts TAX_RATE
 ```
+# sección 4: Object Methods
+
+## 41. Intro to Object Methods
+
+Welcome to the next section of the course.
+
+This is going to be an exciting section because we're going to start to see the power of objects in
+
+Ruby, and we're going to do that by interacting with various object methods.
+
+So just to recap quickly, Ruby is an object oriented programming language.
+
+That means a Ruby program consists of entities called objects.
+
+An object is just a digital data structure.
+
+It's a container for some kind of information that also provides ways to interact with that information.
+
+Different objects, such as integers versus strings, excel at storing and manipulating different types
+
+of data, different types of information.
+
+Just like in the real world, right?
+
+A number represents a different idea than a piece of text.
+
+So in Ruby, an integer and a string are called different objects.
+
+Okay, here is where we start to introduce new ideas to this object oriented paradigm.
+
+So objects in Ruby have methods, and a method is just a behavior or functionality that the object is
+
+capable of performing.
+
+A method is a command to an object or a message to an object.
+
+It's us asking the object to do something for us.
+
+Now we've actually explored methods before.
+
+In Ruby, for example, we've called puts a method.
+
+The puts method simply outputs text to the screen like Hello World.
+
+But puts is a different kind of method because it is a method that is available at the top level.
+
+We can just write it regularly inline like so the methods that we're talking about in this lesson belong
+
+to specific objects.
+
+So, for example, what we have here is a string.
+
+A string is an object in Ruby, and all string objects in Ruby are going to have specific methods on
+
+them.
+
+They're behaviors that we can ask that string to do for us.
+
+So what we can do here is invoke the method or call the method.
+
+We use the exact same terminology that we use with methods like puts, except we're calling these methods
+
+specifically on an object rather than using them at the top level of our program.
+
+The way that we invoke a method on an object is by writing a dot after that object and then writing
+
+the method name.
+
+So these method names are not up to us.
+
+They are built by the Ruby team.
+
+Now, the object that we invoke the method on, in this case, the string of Hello World is called the
+
+receiver because it is the thing that is receiving our method, receiving our message.
+
+So let me give you a very simple example.
+
+Every string in Ruby is going to have a method called length.
+
+So I'm just going to write dot length and that's it.
+
+So we write the object, then a dot, then the method name.
+
+What the length method will do is it's going to tell us the number of characters within that string.
+
+In this case, we're going to get 11 because Hello has five, world has five, and then the space also
+
+counts as a character.
+
+So five plus five plus one equals 11.
+
+So this is an example of us invoking the length method on a string.
+
+The method is just a behavior or functionality, something that the string can do for us, something
+
+that the object is capable of.
+
+All right, So what we're getting on the right hand side, that 11 is what we call the return value
+
+of the method.
+
+The reason it's called a return value is it is what the method is returning to us.
+
+It is the final output.
+
+We're starting with an original string.
+
+We're invoking the length method, and that length method is producing or returning a value of 11.
+
+Now, an interesting way to think about it is this.
+
+11 right here is its own object.
+
+In Ruby, it's a number.
+
+So we are starting with a string object.
+
+We are invoking the length method on it and we're getting back another type of object, which is the
+
+number or the integer in Ruby.
+
+Let me give you another example of a method once again on a string.
+
+So let's write Hello World right here.
+
+And as I mentioned, all of the strings in Ruby are going to have these methods baked in.
+
+These are functionalities that are going to exist on any kind of string that you declare in Ruby.
+
+So, for example, another method we can invoke on a string is called Upcase.
+
+And what Upcase will do is return a brand new string where all of the characters are going to be capitalized
+
+in uppercase.
+
+So what we're going to get here is a new string on the right with Hello World in all caps, right?
+
+So this is an example of something that is baked into Ruby that developers do not have to build from
+
+scratch because it is simply available on any string that we want.
+
+A method is just a command.
+
+And so in this case, we're saying, here's a string of Hello world, please Ruby, run this command
+
+upcase on it.
+
+And the uppercase command returns a new value to to you produces a new object for you, which is a new
+
+string of hello world in all caps.
+
+So uppercase gives you a new string in all caps.
+
+There's also a complementary method called Downcase that gives you a new string in all lowercase letters.
+
+So let me start with something totally different.
+
+Let's do a string here in all caps.
+
+Like totally different.
+
+This is a totally different string from Hello World in the sense that it has different characters,
+
+but it is still the same type of object.
+
+It's still a piece of text.
+
+It's just a piece of text storing different characters.
+
+However, any string that we have in Ruby is going to have the same combination of methods, the same
+
+family of behavior available on it.
+
+So this string is also going to have a length method available on it.
+
+It's also going to have an uppercase method available on it, and it's also going to have the new method
+
+that I want to introduce, which is Downcase.
+
+Once again, the syntax is the same.
+
+We write a period after the object, then the method we want to invoke, and that method has to be spelled
+
+the exact same way that the Ruby team defined it.
+
+So we can't just simply do downcase with a capital E or with an underscore in between.
+
+These are predefined functionalities, so we have to reference them exactly as they are called.
+
+So Downcase is going to produce a return value of a new string where all the characters from the original
+
+string are in lowercase.
+
+So it looks like this.
+
+So once again, these values right here are the return values of these methods.
+
+We are invoking or calling these methods and they are producing a return value and that is what we're
+
+actually outputting with the puts method.
+
+So puts is waiting until this thing evaluates to produce the return value and that's what we're actually
+
+outputting to the screen.
+
+It's important to note that we can call methods on strings or a name that is referencing a string or
+
+any object.
+
+So for example, we can call methods on variables.
+
+It's not that the method is being called explicitly on the variable because the variable is a name.
+
+What we're doing is calling a method on the object that that variable is referencing.
+
+So for example, if I do something like expression here as my variable name and I assign that to totally
+
+different and then I output puts expression dot downcase.
+
+Once again, I am calling the Downcase method on this string right here, and then I'm going to get
+
+the exact same result of totally different.
+
+So a variable is just a name, and whenever Ruby sees it, it substitutes it for its original value.
+
+So all we're doing here when we call Downcase is calling the method on this string.
+
+And Downcase is an example of a method that is available specifically on a string.
+
+So objects are going to have exclusive methods and shared methods depending on their object type.
+
+So there are things that only a string can do.
+
+So a string is going to have some exclusive methods of its own.
+
+And similarly, there are things that only a number can do, and they're going to be exclusive to a
+
+number object in Ruby.
+
+And there's things that both strings and objects and both strings and numbers can do, and those methods
+
+are going to be shared.
+
+So it is somewhat of a memorization exercise in remembering what object I'm working with and what its
+
+capabilities are, which is going to be reflected in the methods that it has.
+
+But the idea remains the same no matter what kind of object you're working with in Ruby, methods are
+
+just behaviors or functionalities that that object is capable of performing.
+
+One final thing I want to show you to close this lesson off is in Ruby, whenever you invoke a method,
+
+you can optionally provide parentheses at the very end of that method name.
+
+So no spaces, just parentheses like so.
+
+And this is a very common syntax in other programming languages.
+
+When you are invoking a method, you provide the opening parentheses and then the closing parentheses.
+
+And sometimes you can even provide values inside those parentheses and we'll talk about that in later
+
+lessons.
+
+But it's the exact same syntax.
+
+At the end of the day, it is just running or invoking that method.
+
+So while parentheses are going to give you the same result and I can show you that by rerunning the
+
+file, the best practice in the Ruby community is to exclude or remove parentheses if they are not needed.
+
+So because these methods just work by themselves without the need for parentheses, if it is the simpler,
+
+more elegant syntax, Ruby is usually going to prefer it.
+
+So this is how you'll typically see it written within other people's code.
+
+All right.
+
+And that's all there is to cover in this lesson.
+
+An object is just a digital data structure.
+
+It's a type of data.
+
+A method is a functionality that that object is capable of.
+
+A method is a message that we send to that object that asks it to do something for us, produce something
+
+for us.
+
+And we invoke methods by writing a dot after the object or a variable that is referenced.
+
+Saying that object.
+
+And then we write that method name.
+
+That method name is not up to us.
+
+These methods have been defined by the Ruby development team.
+
+They are baked into the Ruby language, so we have to know what they are and then what they do for us
+
+because they're going to do things so that we developers don't have to write this logic from scratch.
+
+If you have a string in Ruby and you need it in all uppercase, that functionality is already available
+
+to you via the uppercase method.
+
+And the same thing applies if you need to take the length of a string to find out how many characters
+
+it has, that behavior is available to you via the length method.
+
+So you just write a dot and then the name of the method and that will produce a return value, which
+
+is typically going to be another object.
+
+It can be an object of the same type.
+
+In this case, Hello, World Uppercase produces a string as well, or it can be an object of a totally
+
+different type.
+
+For example, the length method is called on a string of Hello World but produces an integer at the
+
+end of the day.
+
+So a method may produce an object of the same type or of a different type, but the core reason remains
+
+the same.
+
+The reason for a method is to issue a command to an object, an existing object behavior available on
+
+that object that will produce a new value for your program to utilize.
+
+All right.
+
+That's all there is to cover in this lesson.
+
+So I will see you in the next one.
+
+```
+puts "hello world".length
+puts "hello world".upcase
+puts "TOTALLY DIFFERENT".downcase
+
+expression = "TOTALLY DIFFERENT"
+puts expression.downcase
+
+```
+
+##
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
